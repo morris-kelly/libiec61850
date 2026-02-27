@@ -94,6 +94,7 @@ set(API_HEADERS
     hal/inc/hal_ethernet.h
     hal/inc/hal_socket.h
     hal/inc/tls_config.h
+    hal/inc/lib_memory.h
     src/common/inc/libiec61850_common_api.h
     src/common/inc/linked_list.h
     src/iec61850/inc/iec61850_client.h
